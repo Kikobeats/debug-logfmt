@@ -3,7 +3,7 @@
 const origDebug = require('debug')
 
 const timeSpan = require('@kikobeats/time-span')({
-  format: require('pretty-ms')
+  format: require('pretty-ms').default
 })
 
 const encode = require('./encode')
