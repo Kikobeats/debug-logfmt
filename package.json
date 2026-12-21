@@ -59,7 +59,7 @@
     "standard": "latest",
     "standard-markdown": "latest",
     "standard-version": "latest",
-    "strip-ansi": "6",
+    "strip-ansi": "8",
     "tinyspawn": "latest"
   },
   "engines": {
